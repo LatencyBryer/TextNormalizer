@@ -53,7 +53,7 @@ function findEditor(target) {
 
 function NormalizeText(character) {
     // Referente a aquele vão enorme entre as palavras. Aqui ele é normalizado e vira espaço normal.
-    const CharCode = character.CharCodeAt(0);
+    const CharCode = character.charCodeAt(0);
     if (CharCode === 0x3000) return " ";
     // Faixa Fullwidth correspondente ao ASCII comum.
     if (CharCode >= 0xFF01 && CharCode <= 0xFF5E) {
@@ -70,7 +70,7 @@ function NormalizeContent(MsgTxt) {
     let rCurrent = null;
 	
     for (let offset = 0; offset < MsgTxt.length;) {
-        const original = String.fromCharCode(MsgTxt.CharCodeAt(offset));
+        const original = String.fromCharCode(MsgTxt.charCodeAt(offset));
         const replacement = NormalizeText(original);
         CleanTxt += replacement;
 		if (replacement !== original) {
