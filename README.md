@@ -2,14 +2,13 @@
 
 # Ｔｅｘｔ Normalizer
 
-### A small BetterDiscord plugin for turning fullwidth characters into clean text.
-
 [![BetterDiscord Plugin](https://img.shields.io/badge/BetterDiscord-Plugin-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://betterdiscord.app/)
 [![Version](https://img.shields.io/badge/Version-1.2.0-00b894?style=for-the-badge)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Plugin-f1c40f?style=for-the-badge&logo=javascript&logoColor=222)](#)
-[![Keyboard Shortcut](https://img.shields.io/badge/Shortcut-Ctrl%20%2B%20Shift%20%2B%20U-6c5ce7?style=for-the-badge)](#usage)
 
 `Text Normalizer` converts fullwidth letters, numbers, punctuation and ideographic spaces in the currently focused chat. It is useful when text looks unusually spaced out after being copied from somewhere.
+
+**`Ｔｅｘｔ Ｎｏｒｍａｌｉｚｅｒ ➜ Text Normalizer`**
 
 </div>
 
@@ -19,62 +18,12 @@
 
 ### 📌 Quick Navigation
 
-[![Features](https://img.shields.io/badge/✨%20Features-Explore-00b894?style=flat-square)](#features)
 [![Installation](https://img.shields.io/badge/🔧%20Installation-Guide-0984e3?style=flat-square)](#installation)
 [![Usage](https://img.shields.io/badge/⌨️%20Usage-How%20to%20Use-6c5ce7?style=flat-square)](#usage)
 [![Conversion](https://img.shields.io/badge/🔤%20Conversion-Examples-e17055?style=flat-square)](#what-it-converts)
 [![How It Works](https://img.shields.io/badge/🧠%20How%20It%20Works-Details-8e44ad?style=flat-square)](#how-it-works)
 [![Notes](https://img.shields.io/badge/⚠️%20Notes-Read-d63031?style=flat-square)](#important-notes)
 [![Author](https://img.shields.io/badge/👤%20Author-Bryer-00cec9?style=flat-square)](#author)
-[![License](https://img.shields.io/badge/⚖️%20License-Info-636e72?style=flat-square)](#license)
-
-</div>
-
----
-
-<a id="features"></a>
-<div align="center">
-
-## ✨ Features
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🔤 Character Normalization</h3>
-      <p>Convert fullwidth Latin characters, numbers and punctuation into their clean format.</p>
-      <img src="https://img.shields.io/badge/Letters-✔-brightgreen?style=flat-square" />
-      <img src="https://img.shields.io/badge/Numbers-✔-brightgreen?style=flat-square" />
-      <img src="https://img.shields.io/badge/Punctuation-✔-brightgreen?style=flat-square" />
-    </td>
-    <td width="50%" align="center">
-      <h3>⌨️ Custom Keyboard Shortcut</h3>
-      <p>Converts using a configurable key combination.</p>
-      <img src="https://img.shields.io/badge/Default-Ctrl%20%2B%20Shift%20%2B%20U-6c5ce7?style=flat-square" />
-      <img src="https://img.shields.io/badge/Customizable-✔-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <h3>💬 Discord Editor Support</h3>
-      <p>Works with a focused message and supported message-editing inputs.</p>
-      <img src="https://img.shields.io/badge/Message%20Composer-✔-brightgreen?style=flat-square" />
-      <img src="https://img.shields.io/badge/Message%20Editing-✔-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<div align="center">
-
-### Supported Conversions
-
-![Fullwidth Letters](https://img.shields.io/badge/Fullwidth%20Letters-✔-brightgreen?style=flat-square)
-![Fullwidth Numbers](https://img.shields.io/badge/Fullwidth%20Numbers-✔-brightgreen?style=flat-square)
-![Fullwidth Punctuation](https://img.shields.io/badge/Fullwidth%20Punctuation-✔-brightgreen?style=flat-square)
-![Ideographic Space](https://img.shields.io/badge/Ideographic%20Space-✔-brightgreen?style=flat-square)
-![Configurable Keybind](https://img.shields.io/badge/Configurable%20Keybind-✔-brightgreen?style=flat-square)
-![Local Processing](https://img.shields.io/badge/Local%20Processing-✔-brightgreen?style=flat-square)
 
 </div>
 
